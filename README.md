@@ -118,5 +118,5 @@ Varsayılan port: **5000**.
 
 ## Öğrenci bilgisi
 
-- Ad Soyad: **Mehmet Ali KIRAÇÇAKLI**
+- Ad Soyad: **Mehmet Ali KIRAÇÇAKALI**
 - Öğrenci No: **250541069**
